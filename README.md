@@ -30,5 +30,3 @@ Maßnahmen und ein zertifizierter Auditor erforderlich.
 
 Dieses Repository entstand im Rahmen meines Einstiegs in die Informationssicherheit
 und meiner Fortbildung zum Berufsspezialisten Informationssicherheit (IHK).
-Es dient als praktischer Nachweis meiner Fähigkeiten im Bereich Risikomanagement,
-Audit-Methodik und strukturierter Dokumentation nach ISO/IEC 27001.
